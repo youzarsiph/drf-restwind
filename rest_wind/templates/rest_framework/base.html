@@ -96,14 +96,14 @@
                       {% partialdef brand inline %}
                       <h1 class="relative">
                         <a
-                          href="https://www.django-rest-framework.org/"
+                          href="{{ link|default:'https://www.django-rest-framework.org/' }}"
                           class="btn btn-square btn-lg btn-primary bg-linear-0 from-primary to-secondary lg:btn-xl"
                         >
                           <div
                             class="btn btn-square btn-lg btn-primary bg-linear-0 from-primary to-secondary rotate-45 p-0 shadow-none lg:btn-xl"
                           >
                             <i
-                              data-lucide="{% block icon %}braces{% endblock  %}"
+                              data-lucide="{{ icon|default:'braces' }}"
                               class="-rotate-45 lg:size-8 2xl:size-10"
                             ></i>
                           </div>
