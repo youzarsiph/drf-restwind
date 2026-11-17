@@ -393,13 +393,16 @@ HTTP {{ response.status_code }} {{ response.status_text }}
                     </label>
                   </div>
 
+                  {% block sidebar_branding %}
                   <div
                     class="tooltip tooltip-right tooltip-primary before:bg-linear-90 before:from-primary before:to-secondary rtl:before:-bg-linear-90 rtl:tooltip-left lg:hidden"
                     data-tip="{% trans 'Django REST Framework' %}"
                   >
                     {% partial brand %}
                   </div>
+                  {% endblock %}
 
+                  <!---->
                   {% block request_forms %}
                   <!---->
                   {% if 'GET' in allowed_methods %}
